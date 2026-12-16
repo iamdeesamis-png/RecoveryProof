@@ -1,0 +1,359 @@
+{
+  "assurance": "OFFLINE_READ_ONLY_FORENSICS",
+  "audit": {
+    "entries": 3,
+    "head": "095890ca9edd10179304b46a04faace01d372eba798eb2dff99ca12df12789ff",
+    "latest": {
+      "entry": 3,
+      "record_hash": "095890ca9edd10179304b46a04faace01d372eba798eb2dff99ca12df12789ff"
+    },
+    "valid": true
+  },
+  "board_scan": {
+    "duplicates": [],
+    "entries": 204,
+    "errors": [],
+    "gaps": [],
+    "head": "91506ce16b2fcca9c8d46e8275e08b2914c2895e7f10d481b8140723b4a53316",
+    "inversions": [],
+    "valid": true
+  },
+  "classification": {
+    "append_order": "APPEND_ORDER_MATCHES_BOARD_SEQUENCE",
+    "basis": "Board sequence and SOLVED events plus manifest-verified file mtimes independently corroborate DependencyProof completion before BuildProof. Repo8 LIVE_LOG timestamp agrees with its board SOLVED event; Repo7 LIVE_LOG timestamp does not.",
+    "cause": "LIKELY_TRANSCRIPTION_ERROR_OR_STALE_TIMESTAMP",
+    "caveat": "Board event timestamps and filesystem mtimes are not cryptographically trusted wall-clock time; no claim about actor intent or exact cause.",
+    "classification": "TIMESTAMP_TRANSCRIPTION_MISMATCH",
+    "exact_cause": "NOT_VERIFIED",
+    "reconciliation": "RECONCILED",
+    "tampering_indicators": "NONE_OBSERVED"
+  },
+  "created_at": "2026-12-16T08:23:14.836676Z",
+  "errata_verification": {
+    "entries": 1,
+    "errors": [],
+    "head": "db56755dc960301f7d50aff469a8f864ade6ce3628de7e63c5754d3721d56686",
+    "valid": true
+  },
+  "execution_permitted": false,
+  "forensic_timeline": {
+    "corroboration": {
+      "board_sequence_matches_log_order": true,
+      "build_solved_at": "2026-12-16T06:39:47.451592Z",
+      "build_tests_mtime": "2026-12-16T06:39:34.545783Z",
+      "clock_authentication": "NOT VERIFIED",
+      "clock_skew_suspected": false,
+      "completion_order_corroborated": true,
+      "dependency_solved_at": "2026-12-16T06:33:56.567738Z",
+      "dependency_tests_mtime": "2026-12-16T06:33:44.485048Z",
+      "independent_sources": [
+        "hash-validated board event sequence and SOLVED receipts",
+        "per-file filesystem mtimes with upstream manifest verification"
+      ],
+      "repo7_board_vs_tests_mtime_seconds": 12.08269,
+      "repo7_log_timestamp_offset_seconds": 663.432262,
+      "repo8_board_vs_tests_mtime_seconds": 12.905809,
+      "repo8_log_timestamp_offset_seconds": -0.451592
+    },
+    "original_line_refs": {
+      "BuildProof": {
+        "line": 155,
+        "line_sha256": "914786d8629c46de68e2ec953f5bc4b3aa224c1d69ae0f68ff9eaee76a13e019",
+        "raw_bytes": 1278
+      },
+      "DependencyProof": {
+        "line": 153,
+        "line_sha256": "0b704ebe092f4c3d561e8b1596292739e9b4c9f39a2f8e0d4d0a3c76449a81f9",
+        "raw_bytes": 1294
+      }
+    },
+    "repositories": [
+      {
+        "board_post": {
+          "at": "2026-12-16T06:28:37.360061Z",
+          "hash": "09299371a92607d5a48bd0eac20bfea82d136271238916ed5966fc67c5236586",
+          "seq": 130
+        },
+        "board_solved": {
+          "at": "2026-12-16T06:33:56.567738Z",
+          "hash": "5a2e6a5db2101d8c5e11710fbf34457d6ce99d2b5a0d9fc20c53afba831ffafb",
+          "seq": 134
+        },
+        "files": [
+          {
+            "evidence_timestamps": [],
+            "mtime_ns": 1797402823243054795,
+            "mtime_utc": "2026-12-16T06:33:43.243055Z",
+            "path": "examples/dependency-report.json",
+            "sha256": "2e7ae3a8b66a6d822c8de28e0a20d0942a506183793d93e66f8c6976f536bc27"
+          },
+          {
+            "evidence_timestamps": [],
+            "mtime_ns": 1797402824485048081,
+            "mtime_utc": "2026-12-16T06:33:44.485048Z",
+            "path": "TESTS.txt",
+            "sha256": "710e3fb65365c46040ce2426f9f4f030e5454d4cbabef15a51f1fd36f90d71ad"
+          },
+          {
+            "evidence_timestamps": [],
+            "mtime_ns": 1797402824523047876,
+            "mtime_utc": "2026-12-16T06:33:44.523048Z",
+            "path": "MANIFEST.sha256",
+            "sha256": "316399d2df3e208ac34593b63d9d9a778f2beadfaa88e59b86dd3bbb9d308d52"
+          }
+        ],
+        "manifest_sha256": "316399d2df3e208ac34593b63d9d9a778f2beadfaa88e59b86dd3bbb9d308d52",
+        "manifest_valid": true,
+        "repository": "DependencyProof"
+      },
+      {
+        "board_post": {
+          "at": "2026-12-16T06:35:14.220204Z",
+          "hash": "01d211d65a21e4318afd00676382a4e756476cb96f7b8e47719b2ee95b8aed2c",
+          "seq": 135
+        },
+        "board_solved": {
+          "at": "2026-12-16T06:39:47.451592Z",
+          "hash": "55f5e129f84c5d8694ee023c41c68e9b8511751b9df2c23f857bfde72ec5d319",
+          "seq": 139
+        },
+        "files": [
+          {
+            "evidence_timestamps": [
+              {
+                "field": "provenance.recipe.environment.timezone",
+                "value": "UTC"
+              }
+            ],
+            "mtime_ns": 1797403173263785589,
+            "mtime_utc": "2026-12-16T06:39:33.263786Z",
+            "path": "examples/build-report.json",
+            "sha256": "cd828e0fe8737e490b163d049955a57c9c531e8e7c6a66ef387109fb0510872b"
+          },
+          {
+            "evidence_timestamps": [],
+            "mtime_ns": 1797403174545782772,
+            "mtime_utc": "2026-12-16T06:39:34.545783Z",
+            "path": "TESTS.txt",
+            "sha256": "44cbaf34986f52c7ce4f2e929b41c97d54d8bcfa673a3a69707d6e6a523146b9"
+          },
+          {
+            "evidence_timestamps": [],
+            "mtime_ns": 1797403174606782638,
+            "mtime_utc": "2026-12-16T06:39:34.606783Z",
+            "path": "MANIFEST.sha256",
+            "sha256": "babedaf848ec2cd964768cc87cd6fbfd162c307c7e685430faabf203120a0494"
+          }
+        ],
+        "manifest_sha256": "babedaf848ec2cd964768cc87cd6fbfd162c307c7e685430faabf203120a0494",
+        "manifest_valid": true,
+        "repository": "BuildProof"
+      }
+    ]
+  },
+  "history_rewritten": false,
+  "limitations": [
+    "Board hash chain proves event-byte continuity, not trusted time or author identity.",
+    "Filesystem mtimes can be changed and are not trusted timestamps.",
+    "No independent signed timestamp authority or source-control history was available for Repo7/Repo8.",
+    "Exact cause and actor intent remain NOT VERIFIED.",
+    "A matching sequence/time pattern supports chronology, not absolute wall-clock authenticity."
+  ],
+  "live_log_scan": {
+    "bytes": 54125,
+    "duplicate_lines": [],
+    "invalid_timestamp_lines": [],
+    "inversions": [
+      {
+        "at": "2026-12-16T06:39:47+00:00",
+        "line": 155,
+        "previous_at": "2026-12-16T06:45:00+00:00",
+        "previous_line": 153
+      }
+    ],
+    "lines": 185,
+    "sha256": "c49bce93a938a5868cb7cae3daceeee87b2cf7a6316a206a380e4813fdffb25f",
+    "valid": false
+  },
+  "reconciliation_verdict": "RECONCILED",
+  "recovery_plan": [
+    {
+      "action": "Preserve the original LIVE_LOG and board JSONL bytes; do not rewrite historical entries.",
+      "step": 1
+    },
+    {
+      "action": "Retain the separate hash-referenced erratum and evidence snapshot.",
+      "step": 2
+    },
+    {
+      "action": "For future entries, capture UTC timestamp and board sequence/hash in the same append-only checkpoint.",
+      "step": 3
+    },
+    {
+      "action": "If trusted time becomes available, compare its signed receipt without replacing existing timestamps.",
+      "step": 4
+    },
+    {
+      "action": "Keep any unresolved chronology finding BLOCK; do not infer intent.",
+      "step": 5
+    }
+  ],
+  "release_authorized": false,
+  "release_executed": false,
+  "schema": "RecoveryReport/1",
+  "upstream_count": 21,
+  "upstream_manifests": {
+    "repositories": [
+      {
+        "entries": 12,
+        "errors": [],
+        "manifest_sha256": "3af9a23ab6110228fa5d7e9d34ae8927324bb1f62f4f56ec406ec9dccc99f6df",
+        "manifest_valid": true,
+        "repository": "GateProof"
+      },
+      {
+        "entries": 20,
+        "errors": [],
+        "manifest_sha256": "c82b63f5c6783407db540790db6bedd9cc2ce8a1313d1aae7ca064401a07872b",
+        "manifest_valid": true,
+        "repository": "TransportProof"
+      },
+      {
+        "entries": 23,
+        "errors": [],
+        "manifest_sha256": "fd67cfaf7d187e250f823970250b3395aec8b90e36caa5476bb7af144a7b821f",
+        "manifest_valid": true,
+        "repository": "ApkProof"
+      },
+      {
+        "entries": 15,
+        "errors": [],
+        "manifest_sha256": "344063efedbf8af33f136e273479b1fcb138f050e0942753a222ffb7a7a66073",
+        "manifest_valid": true,
+        "repository": "CommsProof"
+      },
+      {
+        "entries": 13,
+        "errors": [],
+        "manifest_sha256": "b660796952169577b744aac302ace33cf43f017bfd47bb100c89d5551406b046",
+        "manifest_valid": true,
+        "repository": "IdentityProof"
+      },
+      {
+        "entries": 18,
+        "errors": [],
+        "manifest_sha256": "a0f5efbb87e9c5c12d0a5414017a6e26012ea055e0e5417ffcf3237d3a7f9dd0",
+        "manifest_valid": true,
+        "repository": "SignProof"
+      },
+      {
+        "entries": 26,
+        "errors": [],
+        "manifest_sha256": "316399d2df3e208ac34593b63d9d9a778f2beadfaa88e59b86dd3bbb9d308d52",
+        "manifest_valid": true,
+        "repository": "DependencyProof"
+      },
+      {
+        "entries": 30,
+        "errors": [],
+        "manifest_sha256": "babedaf848ec2cd964768cc87cd6fbfd162c307c7e685430faabf203120a0494",
+        "manifest_valid": true,
+        "repository": "BuildProof"
+      },
+      {
+        "entries": 16,
+        "errors": [],
+        "manifest_sha256": "e41e53bcb12363fa19393003bbfbfe286bccf04d472203a82d601bb9b4a568de",
+        "manifest_valid": true,
+        "repository": "ReleaseGateProof"
+      },
+      {
+        "entries": 23,
+        "errors": [],
+        "manifest_sha256": "e301b5127216d73cba9d15e5c6d6c0af03b05f01d47d431c70e049161a7e5a80",
+        "manifest_valid": true,
+        "repository": "ArtifactBindingProof"
+      },
+      {
+        "entries": 20,
+        "errors": [],
+        "manifest_sha256": "38f8c7f237fddd90a12917f054acc505af200d681883832e5eedc4f5f82c937c",
+        "manifest_valid": true,
+        "repository": "AttestationProof"
+      },
+      {
+        "entries": 24,
+        "errors": [],
+        "manifest_sha256": "1be16c83cf116b19e779c89f02cb184fda3e3517e7d0c4fc90d3745978108693",
+        "manifest_valid": true,
+        "repository": "TransparencyProof"
+      },
+      {
+        "entries": 20,
+        "errors": [],
+        "manifest_sha256": "2fb7af6b6a8fcf084ab437deeb350a5bac2ee9673d5f59d3df965fd19daa4e40",
+        "manifest_valid": true,
+        "repository": "RoundTable"
+      },
+      {
+        "entries": 24,
+        "errors": [],
+        "manifest_sha256": "266525c6a3e9177cc05cd12291a573aba298a653ee8c3c724a07078501ae0ce5",
+        "manifest_valid": true,
+        "repository": "PluginProof"
+      },
+      {
+        "entries": 28,
+        "errors": [],
+        "manifest_sha256": "b8336aec885c86a8f2334bd87af1183653068c53e42c9b51028eb72108e80df9",
+        "manifest_valid": true,
+        "repository": "PolicyProof"
+      },
+      {
+        "entries": 29,
+        "errors": [],
+        "manifest_sha256": "88b5d17219a07c24ae0c35f6413ab936411c88fa02b35de56c266e3f9f13b50d",
+        "manifest_valid": true,
+        "repository": "AuthorityProof"
+      },
+      {
+        "entries": 26,
+        "errors": [],
+        "manifest_sha256": "7d9be07a13da284f3ef341caf62c9d5a567f8847793b1ff98ce4446c10310155",
+        "manifest_valid": true,
+        "repository": "ExecutionProof"
+      },
+      {
+        "entries": 25,
+        "errors": [],
+        "manifest_sha256": "ff99ffe9881894768399f9a53162b8d61a27a297689c2e5549db79badce7406e",
+        "manifest_valid": true,
+        "repository": "BoundaryProof"
+      },
+      {
+        "entries": 25,
+        "errors": [],
+        "manifest_sha256": "2b08cd481e1ad6f6c94abff65389624c422fe3c78ddb2a2700c0c5a8eb2431a0",
+        "manifest_valid": true,
+        "repository": "TrustAnchorProof"
+      },
+      {
+        "entries": 21,
+        "errors": [],
+        "manifest_sha256": "3ecfd11fe05122292aee9471f0de78062a6ccb60915e35eb8c329f54162e7f56",
+        "manifest_valid": true,
+        "repository": "WitnessProof"
+      },
+      {
+        "entries": 17,
+        "errors": [],
+        "manifest_sha256": "7b8dbdaf7a6fd5c4a1865920abf57f4c2bd1afaefdc74cf5eebd0c0e661bf815",
+        "manifest_valid": true,
+        "repository": "ContinuityProof"
+      }
+    ],
+    "required": 21,
+    "valid": true,
+    "verified": 21
+  }
+}

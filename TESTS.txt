@@ -1,0 +1,28 @@
+test_all_21_upstream_manifests_pass (test_recoveryproof.RecoveryProofTests.test_all_21_upstream_manifests_pass) ... ok
+test_append_only_checkpoint_preserves_errata (test_recoveryproof.RecoveryProofTests.test_append_only_checkpoint_preserves_errata) ... ok
+test_audit_redacts_and_verifies (test_recoveryproof.RecoveryProofTests.test_audit_redacts_and_verifies) ... ok
+test_audit_tamper_rejected (test_recoveryproof.RecoveryProofTests.test_audit_tamper_rejected) ... ok
+test_blank_lines_not_reported_as_duplicate_records (test_recoveryproof.RecoveryProofTests.test_blank_lines_not_reported_as_duplicate_records) ... ok
+test_board_duplicate_post_id_detected (test_recoveryproof.RecoveryProofTests.test_board_duplicate_post_id_detected) ... ok
+test_board_fork_detected (test_recoveryproof.RecoveryProofTests.test_board_fork_detected) ... ok
+test_board_sequence_gap_detected (test_recoveryproof.RecoveryProofTests.test_board_sequence_gap_detected) ... ok
+test_board_timestamp_inversion_detected (test_recoveryproof.RecoveryProofTests.test_board_timestamp_inversion_detected) ... ok
+test_clock_skew_blocks (test_recoveryproof.RecoveryProofTests.test_clock_skew_blocks) ... ok
+test_clock_skew_fixture_fails_closed (test_recoveryproof.RecoveryProofTests.test_clock_skew_fixture_fails_closed) ... ok
+test_fixture_reconstruction_and_errata_roundtrip (test_recoveryproof.RecoveryProofTests.test_fixture_reconstruction_and_errata_roundtrip) ... ok
+test_forged_errata_record_hash_rejected (test_recoveryproof.RecoveryProofTests.test_forged_errata_record_hash_rejected) ... ok
+test_hash_fuzz_mutations_do_not_verify (test_recoveryproof.RecoveryProofTests.test_hash_fuzz_mutations_do_not_verify) ... ok
+test_history_rewrite_guard_is_false (test_recoveryproof.RecoveryProofTests.test_history_rewrite_guard_is_false) ... ok
+test_live_forensic_reconstruction_reconciles (test_recoveryproof.RecoveryProofTests.test_live_forensic_reconstruction_reconciles) ... ok
+test_live_independent_timeline_order (test_recoveryproof.RecoveryProofTests.test_live_independent_timeline_order) ... ok
+test_log_duplicate_lines_detected (test_recoveryproof.RecoveryProofTests.test_log_duplicate_lines_detected) ... ok
+test_multiple_log_inversions_detected (test_recoveryproof.RecoveryProofTests.test_multiple_log_inversions_detected) ... ok
+test_out_of_order_append_classification_blocks (test_recoveryproof.RecoveryProofTests.test_out_of_order_append_classification_blocks) ... ok
+test_tampered_original_log_prefix_rejected (test_recoveryproof.RecoveryProofTests.test_tampered_original_log_prefix_rejected) ... ok
+test_uncorroborated_claim_blocks (test_recoveryproof.RecoveryProofTests.test_uncorroborated_claim_blocks) ... ok
+test_uncorroborated_reconciled_errata_rejected (test_recoveryproof.RecoveryProofTests.test_uncorroborated_reconciled_errata_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.436s
+
+OK
